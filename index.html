@@ -362,13 +362,11 @@
     <aside class="card" id="card" aria-hidden="true">
         <button class="card__close" type="button" aria-label="Chiudi">✕</button>
         <div class="card__head">
-            <div class="card__headtext">
-                <span class="card__chip" id="cardChip"></span>
-                <h3 class="card__term" id="cardTerm"></h3>
-                <p class="card__verse" id="cardVerse"></p>
-            </div>
-            <div class="card__image" id="cardImage" aria-hidden="true"></div>
+            <span class="card__chip" id="cardChip"></span>
+            <h3 class="card__term" id="cardTerm"></h3>
+            <p class="card__verse" id="cardVerse"></p>
         </div>
+        <figure class="card__figure" id="cardImage"></figure>
         <div class="card__body" id="cardBody"></div>
         <div class="card__pointer" aria-hidden="true"></div>
     </aside>
@@ -413,8 +411,8 @@
                     </g>
                   </svg>`,
             /* Incisioni in pubblico dominio di Gustave Doré, scaricate da Wikimedia Commons */
-            purgatorio: `<img class="card__img" src="img-purgatorio.jpg" alt="Il Purgatorio: le anime sulla spiaggia del monte, di Gustave Doré">`,
-            catone: `<img class="card__img" src="img-catone.jpg" alt="Catone l’Uticense, custode del Purgatorio, di Gustave Doré">`
+            purgatorio: `<img src="Images/img-monte-purgatorio.jpg" alt="Il Purgatorio: la spiaggia del Canto I con la montagna che sale verso il cielo, di Gustave Doré"><figcaption>La montagna del Purgatorio · incisione di Gustave Doré</figcaption>`,
+            catone: `<img src="Images/img-catone.jpg" alt="Catone l’Uticense, custode del Purgatorio, di Gustave Doré"><figcaption>Catone l’Uticense · incisione di Gustave Doré</figcaption>`
         };
 
         /* Le note: una voce per ogni termine sottolineato nel testo.

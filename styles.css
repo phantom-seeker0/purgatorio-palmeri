@@ -231,25 +231,39 @@ body.spotlight .term:not(.lit) {
     transform: translateY(0);
 }
 
-/* Intestazione: etichetta di campo, termine, riferimento al verso e figura eventuale */
+/* Intestazione: etichetta di campo, termine, riferimento al verso */
 .card__head {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
-.card__headtext { flex: 1; }
-.card__image { flex: 0 0 auto; padding-top: 4px; }
 
-/* figure in pubblico dominio (incisioni di Doré): altezza contenuta, tinta che si fonde col foglio */
-.card__img {
+/* Banda di figura a tutta larghezza: l'immagine è un vero elemento della card,
+   non più la piccola incisione nell'angolo. Le foto in pubblico dominio (Doré)
+   spaziano l'intera card con altezza contenuta; le figure a linea (SVG) restano
+   sobrie e centrate. */
+.card__figure { margin: 0 0 12px; }
+.card__figure:empty { margin: 0; }
+.card__figure img {
     display: block;
-    width: 108px;
-    height: 108px;
-    object-fit: cover;
+    width: 100%;
+    height: auto;
     border: 1px solid var(--hairline);
-    border-radius: 3px;
+    border-radius: 4px;
+    background: var(--parchment-deep);
     filter: sepia(0.25) contrast(0.98);
+}
+/* didascalia dell'incisione: attribuisce l'opera, come sul foglio di un'edizione */
+.card__figure figcaption {
+    margin-top: 6px;
+    font-size: 0.74rem;
+    font-style: italic;
+    letter-spacing: 0.02em;
+    color: var(--ink-faint);
+    text-align: center;
+}
+/* figure a linea (SVG): sobrie, centrate */
+.card__figure svg {
+    display: block;
+    margin: 0 auto;
 }
 
 .card__chip {
